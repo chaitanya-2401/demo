@@ -3,3 +3,5 @@ this is my second line in git or commit
 
 
 this is my second line for secod commit
+
+this is my third line for third commit

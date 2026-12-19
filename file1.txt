@@ -1,2 +1,5 @@
 this is my first line in git or commit
 this is my second line in git or commit
+
+
+this is my second line for secod commit
